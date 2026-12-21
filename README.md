@@ -48,6 +48,7 @@ Currently, I am a Big Data Engineer on Vanguard's Advice and Wealth Management p
 
 - Databricks Certified Data Engineer Professional
 - AWS Certified Developer Associate
+- Microsoft Certified: Fabric Data Engineer Associate
 
 ## Education
 
