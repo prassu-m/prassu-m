@@ -52,6 +52,5 @@ Currently, I am a Big Data Engineer on Vanguard's Advice and Wealth Management p
 ## Education
 
 - M.S. Business Analytics, University of New Haven, Aug 2023 to Dec 2024
-- B.Tech, Electronics and Communication Engineering, Jawaharlal Nehru University, 2015 to 2019
 
 Building reliable data platforms. Always learning, always shipping.
