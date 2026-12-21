@@ -46,6 +46,23 @@ Currently, I am a Big Data Engineer on Vanguard's Advice and Wealth Management p
 
 ## Certifications
 
+<p align="center">
+  <img src="https://cdn.simpleicons.org/databricks/FF3621" alt="Databricks logo" height="42" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=aws" alt="AWS logo" height="42" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=azure" alt="Microsoft Azure logo" height="42" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Databricks-Certified%20Data%20Engineer%20Professional-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks Certified Data Engineer Professional" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-Certified%20Developer%20Associate-232F3E?style=for-the-badge" alt="AWS Certified Developer Associate" />
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-Data%20Engineer%20Associate-0078D4?style=for-the-badge" alt="Microsoft Certified Fabric Data Engineer Associate" />
+</p>
+
 - Databricks Certified Data Engineer Professional
 - AWS Certified Developer Associate
 - Microsoft Certified: Fabric Data Engineer Associate
