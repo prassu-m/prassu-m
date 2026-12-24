@@ -31,12 +31,49 @@ Currently, I am a **Big Data Engineer on Vanguard's Advice and Wealth Management
 
 ## Technical Toolkit
 
-| Area | Tools |
-| --- | --- |
-| Data engineering | Python · PySpark · SQL · Apache Spark · Apache Airflow · Apache Kafka · Amazon Kinesis · Apache Iceberg · Hadoop |
-| Cloud and platforms | AWS · Azure · Snowflake · Databricks · Azure Synapse Analytics · Azure Data Factory |
-| Engineering | Terraform · Docker · Kubernetes · Jenkins · Java · Scala · Git |
-| Databases | MongoDB · Amazon Redshift · Amazon Athena |
+### Data Engineering & Big Data
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Apache%20Spark-C7512C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
+  <img src="https://img.shields.io/badge/PySpark-C7512C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark" />
+  <img src="https://img.shields.io/badge/Databricks-B03A2E?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Apache%20Kafka-2B2B2B?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-0B6FA4?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
+  <img src="https://img.shields.io/badge/Snowflake-1B7FA6?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake" />
+  <img src="https://img.shields.io/badge/Apache%20Iceberg-4A6FA5?style=for-the-badge" alt="Apache Iceberg" />
+  <img src="https://img.shields.io/badge/Amazon%20Kinesis-5A4A7A?style=for-the-badge" alt="Amazon Kinesis" />
+  <img src="https://img.shields.io/badge/Hadoop-9C6B1E?style=for-the-badge&logo=apachehadoop&logoColor=white" alt="Hadoop" />
+</p>
+
+### Cloud Platforms
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Azure-0F6CBD?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Azure%20Data%20Factory-0F6CBD?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Data Factory" />
+  <img src="https://img.shields.io/badge/Azure%20Synapse%20Analytics-2E5A88?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Synapse Analytics" />
+  <img src="https://img.shields.io/badge/Kubernetes-2F5FB3?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Terraform-5A4FCF?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Docker-1D6FB8?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Jenkins-8A4A3A?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+</p>
+
+### Languages & Frameworks
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Scala-B03A2E?style=for-the-badge&logo=scala&logoColor=white" alt="Scala" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/Java-5382A1?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+</p>
+
+### Databases & Analytics
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MongoDB-3E7C4F?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Amazon%20Redshift-6B4FA1?style=for-the-badge" alt="Amazon Redshift" />
+  <img src="https://img.shields.io/badge/Amazon%20Athena-1F6F78?style=for-the-badge" alt="Amazon Athena" />
+</p>
 
 ## Experience Snapshot
 
