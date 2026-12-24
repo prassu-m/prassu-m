@@ -59,6 +59,10 @@ Currently, I am a **Big Data Engineer on Vanguard's Advice and Wealth Management
   <img src="https://skillicons.dev/icons?i=azure" alt="Microsoft Azure logo" height="44" />
 </p>
 
+- Databricks Certified Data Engineer Professional
+- AWS Certified Developer Associate
+- Microsoft Certified: Fabric Data Engineer Associate
+
 
 
 ## Education
